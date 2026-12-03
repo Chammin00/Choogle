@@ -1301,6 +1301,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/youtube shorts edit for gaming."
       }
     ],
+    "command helper": [
+      {
+        title: "command helper",
+        url: "../command helper/index.html",
+        displayedUrl: "../command helper/index.html",
+        snippet: "Local Antigravity workspace project located at projects/command helper."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",

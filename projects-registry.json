@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-11-30T05:05:32Z",
-    "count":  77,
+    "generatedAt":  "2026-12-02T05:05:38Z",
+    "count":  78,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -427,6 +427,22 @@
                                             "chrome tab and bar"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/chrome tab and bar."
+                     },
+                     {
+                         "id":  "command-helper",
+                         "folder":  "command helper",
+                         "name":  "command helper",
+                         "title":  "command helper",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../command helper/index.html",
+                         "choogleUrl":  "choogle://projects/command%20helper/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "command helper"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/command helper."
                      },
                      {
                          "id":  "comptia-exam-simulator",
