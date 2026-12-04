@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-02T05:05:38Z",
-    "count":  78,
+    "generatedAt":  "2026-12-03T05:05:30Z",
+    "count":  79,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -1320,6 +1320,22 @@
                                             "track most wanted"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/track most wanted."
+                     },
+                     {
+                         "id":  "training-and-certs",
+                         "folder":  "training and certs",
+                         "name":  "training and certs",
+                         "title":  "training and certs",
+                         "category":  "docs",
+                         "categoryLabel":  "Learning \u0026 Docs",
+                         "iconId":  "cat-edu",
+                         "entry":  "../training and certs/index.html",
+                         "choogleUrl":  "choogle://projects/training%20and%20certs/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "training and certs"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/training and certs."
                      },
                      {
                          "id":  "using-ai-agents-for-profit",

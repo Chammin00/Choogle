@@ -1309,6 +1309,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/command helper."
       }
     ],
+    "training and certs": [
+      {
+        title: "training and certs",
+        url: "../training and certs/index.html",
+        displayedUrl: "../training and certs/index.html",
+        snippet: "Local Antigravity workspace project located at projects/training and certs."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",
