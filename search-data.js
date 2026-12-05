@@ -1317,6 +1317,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/training and certs."
       }
     ],
+    "dlm ai agent": [
+      {
+        title: "DLm AI Agent",
+        url: "../DLm AI Agent/BUILD_DLM_AI_AGENT_GUIDE.md",
+        displayedUrl: "../DLm AI Agent/BUILD_DLM_AI_AGENT_GUIDE.md",
+        snippet: "Local Antigravity workspace project located at projects/DLm AI Agent."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",

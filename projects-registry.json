@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-03T05:05:30Z",
-    "count":  79,
+    "generatedAt":  "2026-12-04T05:05:19Z",
+    "count":  80,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -498,6 +498,22 @@
                                             "desktopscreensaver"
                                         ],
                          "snippet":  "Atmospheric cosmic cityscape canvas screensavers rendered dynamically across seasons (Spring, Summer, Autumn, Winter, Rain)."
+                     },
+                     {
+                         "id":  "dlm-ai-agent",
+                         "folder":  "DLm AI Agent",
+                         "name":  "DLm AI Agent",
+                         "title":  "DLm AI Agent",
+                         "category":  "ai",
+                         "categoryLabel":  "AI \u0026 Agents",
+                         "iconId":  "cat-ai",
+                         "entry":  "../DLm AI Agent/BUILD_DLM_AI_AGENT_GUIDE.md",
+                         "choogleUrl":  "choogle://projects/DLm%20AI%20Agent/BUILD_DLM_AI_AGENT_GUIDE.md",
+                         "hasHtml":  false,
+                         "searchKeys":  [
+                                            "dlm ai agent"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/DLm AI Agent."
                      },
                      {
                          "id":  "docker",
