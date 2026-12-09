@@ -1325,6 +1325,38 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/DLm AI Agent."
       }
     ],
+    "new desktop gui": [
+      {
+        title: "New desktop GUI",
+        url: "../New desktop GUI/ui/index.html",
+        displayedUrl: "../New desktop GUI/ui/index.html",
+        snippet: "Local Antigravity workspace project located at projects/New desktop GUI."
+      }
+    ],
+    "azure": [
+      {
+        title: "azure",
+        url: "../azure/STUDY_TRACKER.md",
+        displayedUrl: "../azure/STUDY_TRACKER.md",
+        snippet: "Local Antigravity workspace project located at projects/azure."
+      }
+    ],
+    "rhcsa rhel10 3d studio": [
+      {
+        title: "rhcsa rhel10 3d studio",
+        url: "../rhcsa-rhel10-3d-studio/index.html",
+        displayedUrl: "../rhcsa-rhel10-3d-studio/index.html",
+        snippet: "Local Antigravity workspace project located at projects/rhcsa-rhel10-3d-studio."
+      }
+    ],
+    "xbox dev mode": [
+      {
+        title: "xbox dev mode",
+        url: "../xbox dev mode/README.md",
+        displayedUrl: "../xbox dev mode/README.md",
+        snippet: "Local Antigravity workspace project located at projects/xbox dev mode."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",

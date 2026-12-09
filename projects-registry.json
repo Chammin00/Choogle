@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-04T05:05:19Z",
-    "count":  80,
+    "generatedAt":  "2026-12-07T05:05:16Z",
+    "count":  84,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -296,6 +296,22 @@
                          "snippet":  "Local Antigravity workspace project located at projects/aws."
                      },
                      {
+                         "id":  "azure",
+                         "folder":  "azure",
+                         "name":  "azure",
+                         "title":  "azure",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../azure/STUDY_TRACKER.md",
+                         "choogleUrl":  "choogle://projects/azure/STUDY_TRACKER.md",
+                         "hasHtml":  false,
+                         "searchKeys":  [
+                                            "azure"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/azure."
+                     },
+                     {
                          "id":  "backgrounds-for-gaming-apps",
                          "folder":  "backgrounds for gaming,apps",
                          "name":  "backgrounds for gaming,apps",
@@ -507,9 +523,9 @@
                          "category":  "ai",
                          "categoryLabel":  "AI \u0026 Agents",
                          "iconId":  "cat-ai",
-                         "entry":  "../DLm AI Agent/BUILD_DLM_AI_AGENT_GUIDE.md",
-                         "choogleUrl":  "choogle://projects/DLm%20AI%20Agent/BUILD_DLM_AI_AGENT_GUIDE.md",
-                         "hasHtml":  false,
+                         "entry":  "../DLm AI Agent/web/index.html",
+                         "choogleUrl":  "choogle://projects/DLm%20AI%20Agent/web/index.html",
+                         "hasHtml":  true,
                          "searchKeys":  [
                                             "dlm ai agent"
                                         ],
@@ -923,6 +939,22 @@
                          "snippet":  "Local Antigravity workspace project located at projects/My Social Media."
                      },
                      {
+                         "id":  "new-desktop-gui",
+                         "folder":  "New desktop GUI",
+                         "name":  "New desktop GUI",
+                         "title":  "New desktop GUI",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../New desktop GUI/ui/index.html",
+                         "choogleUrl":  "choogle://projects/New%20desktop%20GUI/ui/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "new desktop gui"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/New desktop GUI."
+                     },
+                     {
                          "id":  "note-taker",
                          "folder":  "note taker",
                          "name":  "Notes Hub",
@@ -1170,6 +1202,23 @@
                          "snippet":  "Red Hat Certified System Administrator study suite with interactive browser terminal practice simulator."
                      },
                      {
+                         "id":  "rhcsa-rhel10-3d-studio",
+                         "folder":  "rhcsa-rhel10-3d-studio",
+                         "name":  "rhcsa rhel10 3d studio",
+                         "title":  "rhcsa rhel10 3d studio",
+                         "category":  "games",
+                         "categoryLabel":  "3D \u0026 Spatial",
+                         "iconId":  "cat-vr",
+                         "entry":  "../rhcsa-rhel10-3d-studio/index.html",
+                         "choogleUrl":  "choogle://projects/rhcsa-rhel10-3d-studio/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "rhcsa rhel10 3d studio",
+                                            "rhcsa-rhel10-3d-studio"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/rhcsa-rhel10-3d-studio."
+                     },
+                     {
                          "id":  "sandbox",
                          "folder":  "sandbox",
                          "name":  "Sandbox",
@@ -1406,6 +1455,22 @@
                                             "vuln"
                                         ],
                          "snippet":  "VulnGuard vulnerability management MVC web app with SQLite database, hardening services, and crypto tools."
+                     },
+                     {
+                         "id":  "xbox-dev-mode",
+                         "folder":  "xbox dev mode",
+                         "name":  "xbox dev mode",
+                         "title":  "xbox dev mode",
+                         "category":  "games",
+                         "categoryLabel":  "Games \u0026 Sims",
+                         "iconId":  "cat-game",
+                         "entry":  "../xbox dev mode/README.md",
+                         "choogleUrl":  "choogle://projects/xbox%20dev%20mode/README.md",
+                         "hasHtml":  false,
+                         "searchKeys":  [
+                                            "xbox dev mode"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/xbox dev mode."
                      },
                      {
                          "id":  "youtube-channels",
