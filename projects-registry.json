@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-09T05:05:34Z",
-    "count":  84,
+    "generatedAt":  "2026-12-14T06:01:08Z",
+    "count":  85,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -788,6 +788,22 @@
                                             "is this ai"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/is this AI."
+                     },
+                     {
+                         "id":  "learning-studio",
+                         "folder":  "Learning Studio",
+                         "name":  "Learning Studio",
+                         "title":  "Learning Studio",
+                         "category":  "docs",
+                         "categoryLabel":  "Learning \u0026 Docs",
+                         "iconId":  "cat-edu",
+                         "entry":  "../Learning Studio/index.html",
+                         "choogleUrl":  "choogle://projects/Learning%20Studio/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "learning studio"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/Learning Studio."
                      },
                      {
                          "id":  "maps-and-wikepedia",

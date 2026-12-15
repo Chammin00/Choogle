@@ -1357,6 +1357,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/xbox dev mode."
       }
     ],
+    "learning studio": [
+      {
+        title: "Learning Studio",
+        url: "../Learning Studio/index.html",
+        displayedUrl: "../Learning Studio/index.html",
+        snippet: "Local Antigravity workspace project located at projects/Learning Studio."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",
