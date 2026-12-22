@@ -1,6 +1,6 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-16T06:13:20Z",
+    "generatedAt":  "2026-12-21T05:05:14Z",
     "count":  85,
     "suiteApps":  [
                       {
@@ -271,9 +271,9 @@
                          "category":  "utilities",
                          "categoryLabel":  "Productivity \u0026 Tools",
                          "iconId":  "cat-tools",
-                         "entry":  "../automate my day/README.md",
-                         "choogleUrl":  "choogle://projects/automate%20my%20day/README.md",
-                         "hasHtml":  false,
+                         "entry":  "../automate my day/modules/youtube/studio_gui/index.html",
+                         "choogleUrl":  "choogle://projects/automate%20my%20day/modules/youtube/studio_gui/index.html",
+                         "hasHtml":  true,
                          "searchKeys":  [
                                             "automate my day"
                                         ],
