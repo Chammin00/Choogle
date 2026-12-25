@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-23T05:17:08Z",
-    "count":  85,
+    "generatedAt":  "2026-12-24T06:30:31Z",
+    "count":  86,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -1233,6 +1233,22 @@
                                             "rhcsa-rhel10-3d-studio"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/rhcsa-rhel10-3d-studio."
+                     },
+                     {
+                         "id":  "rog-ally",
+                         "folder":  "Rog Ally",
+                         "name":  "Rog Ally",
+                         "title":  "Rog Ally",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../Rog Ally/assets/sonic2-wallpaper.html",
+                         "choogleUrl":  "choogle://projects/Rog%20Ally/assets/sonic2-wallpaper.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "rog ally"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/Rog Ally."
                      },
                      {
                          "id":  "sandbox",

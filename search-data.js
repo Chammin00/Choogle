@@ -1365,6 +1365,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/Learning Studio."
       }
     ],
+    "rog ally": [
+      {
+        title: "Rog Ally",
+        url: "../Rog Ally/assets/sonic2-wallpaper.html",
+        displayedUrl: "../Rog Ally/assets/sonic2-wallpaper.html",
+        snippet: "Local Antigravity workspace project located at projects/Rog Ally."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",
