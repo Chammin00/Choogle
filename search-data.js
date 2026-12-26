@@ -1373,6 +1373,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/Rog Ally."
       }
     ],
+    "tailscale": [
+      {
+        title: "Tailscale",
+        url: "../Tailscale/command-center/public/index.html",
+        displayedUrl: "../Tailscale/command-center/public/index.html",
+        snippet: "Local Antigravity workspace project located at projects/Tailscale."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",

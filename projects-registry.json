@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-24T06:30:31Z",
-    "count":  86,
+    "generatedAt":  "2026-12-25T05:05:42Z",
+    "count":  87,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -1385,6 +1385,22 @@
                                             "synergize and pay"
                                         ],
                          "snippet":  "Confidential portfolio manifest and monetization strategy interactive dashboard displaying pricing, tiers, and commercial blueprints."
+                     },
+                     {
+                         "id":  "tailscale",
+                         "folder":  "Tailscale",
+                         "name":  "Tailscale",
+                         "title":  "Tailscale",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../Tailscale/command-center/public/index.html",
+                         "choogleUrl":  "choogle://projects/Tailscale/command-center/public/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "tailscale"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/Tailscale."
                      },
                      {
                          "id":  "track-home-value",
