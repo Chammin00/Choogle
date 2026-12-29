@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-25T05:05:42Z",
-    "count":  87,
+    "generatedAt":  "2026-12-28T05:05:19Z",
+    "count":  91,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -481,6 +481,22 @@
                          "snippet":  "Comprehensive CompTIA Security+ SY0-701 exam simulator with practice engines, PBQ engine, flashcards, and mock exam PDFs."
                      },
                      {
+                         "id":  "dashboard-modify",
+                         "folder":  "Dashboard modify",
+                         "name":  "Dashboard modify",
+                         "title":  "Dashboard modify",
+                         "category":  "games",
+                         "categoryLabel":  "Games \u0026 Sims",
+                         "iconId":  "cat-game",
+                         "entry":  "../Dashboard modify/reports/enhancement-scout-2026-12-26.md",
+                         "choogleUrl":  "choogle://projects/Dashboard%20modify/reports/enhancement-scout-2026-12-26.md",
+                         "hasHtml":  false,
+                         "searchKeys":  [
+                                            "dashboard modify"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/Dashboard modify."
+                     },
+                     {
                          "id":  "deploy",
                          "folder":  "deploy",
                          "name":  "deploy",
@@ -676,6 +692,22 @@
                          "snippet":  "Local Antigravity workspace project located at projects/google drive organizer."
                      },
                      {
+                         "id":  "google-fitbit-air",
+                         "folder":  "google fitbit air",
+                         "name":  "google fitbit air",
+                         "title":  "google fitbit air",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../google fitbit air/web-dashboard/index.html",
+                         "choogleUrl":  "choogle://projects/google%20fitbit%20air/web-dashboard/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "google fitbit air"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/google fitbit air."
+                     },
+                     {
                          "id":  "google-flow-movies",
                          "folder":  "Google Flow- Movies",
                          "name":  "Google Flow  Movies",
@@ -683,8 +715,8 @@
                          "category":  "media",
                          "categoryLabel":  "Media \u0026 Audio",
                          "iconId":  "cat-media",
-                         "entry":  "../Google Flow- Movies/dead-channel-13/production_bible.md",
-                         "choogleUrl":  "choogle://projects/Google%20Flow-%20Movies/dead-channel-13/production_bible.md",
+                         "entry":  "../Google Flow- Movies/TRAINING_KLING45_AI_ANIME.md",
+                         "choogleUrl":  "choogle://projects/Google%20Flow-%20Movies/TRAINING_KLING45_AI_ANIME.md",
                          "hasHtml":  false,
                          "searchKeys":  [
                                             "google flow  movies",
@@ -708,6 +740,22 @@
                                             "google flow-music"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/Google Flow-music."
+                     },
+                     {
+                         "id":  "google-nest",
+                         "folder":  "google nest",
+                         "name":  "google nest",
+                         "title":  "google nest",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../google nest/public/index.html",
+                         "choogleUrl":  "choogle://projects/google%20nest/public/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "google nest"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/google nest."
                      },
                      {
                          "id":  "how-to-train-your-ai",
@@ -1449,6 +1497,22 @@
                                             "training and certs"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/training and certs."
+                     },
+                     {
+                         "id":  "tv-remotes",
+                         "folder":  "tv remotes",
+                         "name":  "tv remotes",
+                         "title":  "tv remotes",
+                         "category":  "utilities",
+                         "categoryLabel":  "Productivity \u0026 Tools",
+                         "iconId":  "cat-tools",
+                         "entry":  "../tv remotes/public/index.html",
+                         "choogleUrl":  "choogle://projects/tv%20remotes/public/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "tv remotes"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/tv remotes."
                      },
                      {
                          "id":  "using-ai-agents-for-profit",

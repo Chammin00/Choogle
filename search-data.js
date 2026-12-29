@@ -1381,6 +1381,38 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/Tailscale."
       }
     ],
+    "google nest": [
+      {
+        title: "google nest",
+        url: "../google nest/public/index.html",
+        displayedUrl: "../google nest/public/index.html",
+        snippet: "Local Antigravity workspace project located at projects/google nest."
+      }
+    ],
+    "tv remotes": [
+      {
+        title: "tv remotes",
+        url: "../tv remotes/public/index.html",
+        displayedUrl: "../tv remotes/public/index.html",
+        snippet: "Local Antigravity workspace project located at projects/tv remotes."
+      }
+    ],
+    "dashboard modify": [
+      {
+        title: "Dashboard modify",
+        url: "../Dashboard modify/reports/enhancement-scout-2026-12-26.md",
+        displayedUrl: "../Dashboard modify/reports/enhancement-scout-2026-12-26.md",
+        snippet: "Local Antigravity workspace project located at projects/Dashboard modify."
+      }
+    ],
+    "google fitbit air": [
+      {
+        title: "google fitbit air",
+        url: "../google fitbit air/web-dashboard/index.html",
+        displayedUrl: "../google fitbit air/web-dashboard/index.html",
+        snippet: "Local Antigravity workspace project located at projects/google fitbit air."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",
