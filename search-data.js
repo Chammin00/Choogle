@@ -1413,6 +1413,22 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/google fitbit air."
       }
     ],
+    "mod games": [
+      {
+        title: "mod games",
+        url: "../mod games/SilksongDixieKong/README.md",
+        displayedUrl: "../mod games/SilksongDixieKong/README.md",
+        snippet: "Local Antigravity workspace project located at projects/mod games."
+      }
+    ],
+    "mod tekken 8": [
+      {
+        title: "Mod Tekken 8",
+        url: "../Mod Tekken 8/tools/retoc/README.md",
+        displayedUrl: "../Mod Tekken 8/tools/retoc/README.md",
+        snippet: "Local Antigravity workspace project located at projects/Mod Tekken 8."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",

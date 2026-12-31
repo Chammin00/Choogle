@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-29T05:05:15Z",
-    "count":  91,
+    "generatedAt":  "2026-12-30T05:05:20Z",
+    "count":  93,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -916,6 +916,38 @@
                                             "mobile game"
                                         ],
                          "snippet":  "Local Antigravity workspace project located at projects/mobile game."
+                     },
+                     {
+                         "id":  "mod-games",
+                         "folder":  "mod games",
+                         "name":  "mod games",
+                         "title":  "mod games",
+                         "category":  "games",
+                         "categoryLabel":  "Games \u0026 Sims",
+                         "iconId":  "cat-game",
+                         "entry":  "../mod games/SilksongDixieKong/README.md",
+                         "choogleUrl":  "choogle://projects/mod%20games/SilksongDixieKong/README.md",
+                         "hasHtml":  false,
+                         "searchKeys":  [
+                                            "mod games"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/mod games."
+                     },
+                     {
+                         "id":  "mod-tekken-8",
+                         "folder":  "Mod Tekken 8",
+                         "name":  "Mod Tekken 8",
+                         "title":  "Mod Tekken 8",
+                         "category":  "games",
+                         "categoryLabel":  "Games \u0026 Sims",
+                         "iconId":  "cat-game",
+                         "entry":  "../Mod Tekken 8/tools/retoc/README.md",
+                         "choogleUrl":  "choogle://projects/Mod%20Tekken%208/tools/retoc/README.md",
+                         "hasHtml":  false,
+                         "searchKeys":  [
+                                            "mod tekken 8"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/Mod Tekken 8."
                      },
                      {
                          "id":  "monopoly",
