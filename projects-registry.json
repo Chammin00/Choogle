@@ -1,6 +1,6 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-30T05:05:20Z",
+    "generatedAt":  "2026-12-31T05:05:37Z",
     "count":  93,
     "suiteApps":  [
                       {
@@ -925,9 +925,9 @@
                          "category":  "games",
                          "categoryLabel":  "Games \u0026 Sims",
                          "iconId":  "cat-game",
-                         "entry":  "../mod games/SilksongDixieKong/README.md",
-                         "choogleUrl":  "choogle://projects/mod%20games/SilksongDixieKong/README.md",
-                         "hasHtml":  false,
+                         "entry":  "../mod games/SpriteCharacters/previewer.html",
+                         "choogleUrl":  "choogle://projects/mod%20games/SpriteCharacters/previewer.html",
+                         "hasHtml":  true,
                          "searchKeys":  [
                                             "mod games"
                                         ],
