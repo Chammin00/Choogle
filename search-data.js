@@ -1429,6 +1429,14 @@ const SEARCH_DATA = {
         snippet: "Local Antigravity workspace project located at projects/Mod Tekken 8."
       }
     ],
+    "ccna bootcamp": [
+      {
+        title: "ccna bootcamp",
+        url: "../ccna bootcamp/index.html",
+        displayedUrl: "../ccna bootcamp/index.html",
+        snippet: "Local Antigravity workspace project located at projects/ccna bootcamp."
+      }
+    ],
     "applications": [
       {
         title: "Choogle Application Hub — All Projects & Tools",

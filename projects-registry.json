@@ -1,7 +1,7 @@
 {
     "version":  "2.0.0",
-    "generatedAt":  "2026-12-31T05:05:37Z",
-    "count":  93,
+    "generatedAt":  "2027-01-01T05:05:26Z",
+    "count":  94,
     "suiteApps":  [
                       {
                           "id":  "choogle-home",
@@ -377,6 +377,22 @@
                                             "bot detection"
                                         ],
                          "snippet":  "Real-time social media bot \u0026 ragebait intelligence platform with live feed monitor, profile deep scan, and Chrome extension."
+                     },
+                     {
+                         "id":  "ccna-bootcamp",
+                         "folder":  "ccna bootcamp",
+                         "name":  "ccna bootcamp",
+                         "title":  "ccna bootcamp",
+                         "category":  "systems",
+                         "categoryLabel":  "Systems \u0026 Labs",
+                         "iconId":  "cat-systems",
+                         "entry":  "../ccna bootcamp/index.html",
+                         "choogleUrl":  "choogle://projects/ccna%20bootcamp/index.html",
+                         "hasHtml":  true,
+                         "searchKeys":  [
+                                            "ccna bootcamp"
+                                        ],
+                         "snippet":  "Local Antigravity workspace project located at projects/ccna bootcamp."
                      },
                      {
                          "id":  "cert-training-guide",
